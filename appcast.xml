@@ -3,6 +3,21 @@
     <channel>
         <title>Konpo</title>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Thu, 26 Nov 2026 21:46:34 +0700</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>What&#x27;s new in Konpo 1.2.1</h2>
+<ul>
+<li><b>Set Konpo as your default music player.</b> Konpo now shows up under Open With for MP3, FLAC, WAV, AIFF, M4A/AAC, M4B and CAF files. To use it for every file of a kind, select one in Finder, press ⌘I, pick Konpo under “Open with” and click <b>Change All…</b>.</li>
+<li><b>Double-click a song to play it.</b> It's added to the <b>Opened Files</b> playlist and starts playing right away. Open more files and they join the same playlist. Delete the playlist to start a fresh one.</li>
+<li><b>One main window.</b> Opening files no longer piles up extra windows behind the main one.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/konpo/releases/download/1.2.1/Konpo-1.2.1.dmg" length="5927171" type="application/octet-stream" sparkle:edSignature="h3ZeXNQ/zxvUHadFheroKP2luT1fliNeZVb0xGXojQAcwhKw9B6w8UmalY1zySzt06VTGmQaW5Fw95lq8zZwBg=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Wed, 18 Nov 2026 13:44:31 +0700</pubDate>
             <sparkle:version>3</sparkle:version>
