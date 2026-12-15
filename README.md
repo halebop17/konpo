@@ -70,7 +70,8 @@ unless you ask for it.
 - **Mini player** — **⌥⌘M** swaps the window for a slim bar that floats above
   everything: transport, a scrolling title, the little spectrum and the time.
   Drag it anywhere; right-click for options; the expand button (or ⌥⌘M) brings
-  the full window back. Prefer the old look? Switch it to **Classic** (below).
+  the full window back. Prefer the old look? **⇧⌘M** opens the **Classic**
+  player instead (below).
 - **Equalizer** — a 10-band EQ with presets (Rock, Pop, Classical, Dance,
   Bass, Treble, Vocal) and your own saved ones, in its own window: **⇧⌘E**, the
   sliders button in the titlebar (lit while the EQ is on), or Window ›
@@ -135,10 +136,9 @@ with **⇧⌘V**. It reacts live to whatever's playing.
 Konpo's compact player comes in two styles. **Modern** is the slim bar;
 **Classic** is the old three-window stack — player, equalizer and playlist
 editor — drawn pixel for pixel from a classic skin. Click the **bolt** button
-in the library window's toolbar to switch to Classic and open it in one go, or
-pick a style in **Window › Player Style**, Settings → Appearance, or either
-player's own menu; **⌥⌘M** then opens whichever style you picked. Your library
-window stays exactly as it is.
+in the library window's toolbar, or press **⇧⌘M** (Window › Classic Player).
+⇧⌘M again goes back to the library, and ⌥⌘M swaps the classic player for the
+slim mini player. Your library window stays exactly as it is.
 
 - **Skins** — drop a `.wsz` file on any Konpo window, or double-click one in
   Finder, and it's installed and used. Pick between them in **View › Skins** (or
@@ -203,7 +203,8 @@ track, and start playing without touching the mouse.
 | **⌘B** | Show / hide the album-art panel |
 | **⇧⌘V** | Open / close the visualizer |
 | **⇧⌘E** | Open / close the equalizer (the classic one while the classic player is up) |
-| **⌥⌘M** | Swap the main window for the mini player — the slim bar or the classic player, per Window › Player Style — and back |
+| **⌥⌘M** | Swap the main window for the mini player and back (from the classic player: swap it for the mini player) |
+| **⇧⌘M** | Swap the main window for the classic player and back (from the mini player: swap it for the classic player) |
 | **⌥⌘P** | Open / close the classic playlist editor (Classic style) |
 | **⌃D** | Classic player: double size on / off |
 | **⌘,** | Settings — appearance, playback, updates |
