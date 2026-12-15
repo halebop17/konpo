@@ -3,6 +3,24 @@
     <channel>
         <title>Konpo</title>
         <item>
+            <title>1.5</title>
+            <pubDate>Tue, 15 Dec 2026 19:45:24 +0700</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>What's new in Konpo 1.5</h2>
+<ul>
+<li><b>Classic mode.</b> The compact player now comes in two styles: <b>Modern</b>, the slim bar, and <b>Classic</b>, the old three-window stack of player, equalizer and playlist editor, drawn pixel for pixel from a classic Winamp skin. Click the new <b>bolt</b> button in the toolbar to switch to Classic and open it, or pick a style in <b>Window › Player Style</b> or Settings → Appearance. <b>⌥⌘M</b> opens whichever style you picked. Your library window stays as it is.</li>
+<li><b>Load any classic skin (.wsz).</b> Drop a <code>.wsz</code> file on any Konpo window, or double-click one in Finder. Choose between your skins in <b>View › Skins</b>. <i>Get More Skins…</i> opens the <a href="https://skins.webamp.org/">Winamp Skin Museum</a>. Skins with custom window shapes keep them.</li>
+<li><b>The playlist editor is your play queue</b>, with Up Next right after the current track. Drag to reorder, press ⌫ to remove, drop files to add.</li>
+<li><b>Docking and sizes.</b> The classic windows snap together and move as one. Double-click a title bar to shade a window down to a slim strip. Pick 1×, 2× or 3× in <b>View › Size</b>, or press <b>⌃D</b> for double size; skins stay sharp on Retina screens. Winamp's keys work in the classic windows: Z X C V B, J and the rest.</li>
+<li><b>New About tab</b> in Settings, and Playback is now the first tab.</li>
+<li><b>Preamp fix.</b> The preamp slider no longer draws a second line of ticks, and you can type an exact value (±12 dB).</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/konpo/releases/download/1.5/Konpo-1.5.dmg" length="6628217" type="application/octet-stream" sparkle:edSignature="TlHFfcp+vkyOy5yeFzlW8vIGqLP4WdXgJRzKdHGNQH4IK3Zo71KrFn5c/ZPf2N5ENTh7f07YwAWU8RvNIHQ+BA=="/>
+        </item>
+        <item>
             <title>1.2.1</title>
             <pubDate>Thu, 26 Nov 2026 21:46:34 +0700</pubDate>
             <sparkle:version>4</sparkle:version>
