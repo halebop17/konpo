@@ -3,6 +3,21 @@
     <channel>
         <title>Konpo</title>
         <item>
+            <title>1.5.4</title>
+            <pubDate>Sat, 26 Dec 2026 01:47:06 +0700</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>What's new in Konpo 1.5.4</h2>
+<ul>
+<li><b>WavPack.</b> Konpo plays .wv files, with their tags, covers and ReplayGain. A CUE sheet that points to a .wv file shows its separate tracks and plays them without gaps. (DSD files, and files made before WavPack 4, aren't supported.)</li>
+<li><b>No more freeze between sample rates.</b> Konpo could freeze or quit when the next track had a different sample rate, for example 96 kHz after 44.1 kHz.</li>
+<li><b>A tidier folder list.</b> Folders without any music in them, like Art or Scans, are now hidden. To see them again, turn off "Hide folders without music" in Settings → Playback.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/konpo/releases/download/1.5.4/Konpo-1.5.4.dmg" length="7123445" type="application/octet-stream" sparkle:edSignature="eYTT0s7Mpvm03M9xpHeDzrGr9vrUUrG8NCyG5E6JB4kZLemUFFFOROHuCUaXGju38IYifm1fO8MnDSZFk7e2Dw=="/>
+        </item>
+        <item>
             <title>1.5.3</title>
             <pubDate>Wed, 23 Dec 2026 16:47:36 +0700</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -34,19 +49,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/halebop17/konpo/releases/download/1.5.2/Konpo-1.5.2.dmg" length="6980908" type="application/octet-stream" sparkle:edSignature="Fn5RaXMZItLP7mB27j3bz6KIfo5j6VUV0DFQoJUPBybqWpsTbY8GtiEfRvTuCbLTIds47KyqcEW8Ala61d62DQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 15 Dec 2026 22:52:29 +0700</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>What's new in Konpo 1.5.1</h2>
-<ul>
-<li><b>A shortcut for each player.</b> <b>⌥⌘M</b> always opens the slim mini player, and the new <b>⇧⌘M</b> opens the classic player. Press a player's own shortcut again to go back to the library, or the other one to swap players in place. Both are in the Window menu as <b>Mini Player</b> and <b>Classic Player</b>, replacing Window › Player Style. Before, ⌥⌘M opened whichever style you had used last, so after trying Classic there was no shortcut back to the mini player.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/halebop17/konpo/releases/download/1.5.1/Konpo-1.5.1.dmg" length="6626829" type="application/octet-stream" sparkle:edSignature="iU/OWgwkJ3LVMTBLY2Ch6xk8+xRs1HhpQmFkxd8jaaBuWZJNzthBw4+1y80qqgfFrP0LwUvaF53llxzfiBstCQ=="/>
         </item>
     </channel>
 </rss>
